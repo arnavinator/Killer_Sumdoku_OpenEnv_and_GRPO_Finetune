@@ -1,0 +1,2 @@
+[console_scripts]
+server = killer_sudoku_env.server.app:main
